@@ -18,7 +18,7 @@ from aiogram.types import (
 # ================== НАСТРОЙКИ ==================
 BOT_TOKEN = os.getenv("BOT_TOKEN", "")
 
-MAIN_CHANNEL_URL = "https://t.me/suncashy"   # основной канал
+MAIN_CHANNEL_URL = "https://t.me/+7up7VHpTqjlmZTRi"   # основной канал
 MANAGER_URL = ""                              # ссылка на менеджера (добавим позже)
 
 BANNER_START = "start.jpg"            # баннер 1: «Жми /start»
