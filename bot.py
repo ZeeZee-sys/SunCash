@@ -21,8 +21,8 @@ BOT_TOKEN = os.getenv("BOT_TOKEN", "")
 MAIN_CHANNEL_URL = "https://t.me/+7up7VHpTqjlmZTRi"   # основной канал
 MANAGER_URL = ""                              # ссылка на менеджера (добавим позже)
 
-BANNER_START = "start.jpg"            # баннер 1: «Жми /start»
-BANNER_APPROVED = "approved.jpg"      # баннер 2: «Заявка одобрена»
+BANNER_START = "start.jpg.jpg"            # баннер 1: «Жми /start»
+BANNER_APPROVED = "approved.jpg.jpg"      # баннер 2: «Заявка одобрена»
 
 PENDING_FILE = "/data/pending.json" if os.path.isdir("/data") else "pending.json"                 # хранит заявки на вход: user_id -> [chat_id, ...]
 # ===============================================
